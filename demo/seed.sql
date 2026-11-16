@@ -1,3 +1,0 @@
-INSERT OR IGNORE INTO placements(id,publisher_domain,width,height,active) VALUES ('expertcareers-sidebar-300x250','expertcareers.net',300,250,1);
-INSERT OR IGNORE INTO campaigns(id,name,status,starts_at,ends_at,max_impressions) VALUES ('demo-campaign','Demo banner','approved','2026-01-01T00:00:00.000Z','2028-01-01T00:00:00.000Z',1000);
-INSERT OR IGNORE INTO creatives(id,campaign_id,placement_id,image_url,destination_url,alt_text,active) VALUES ('demo-creative','demo-campaign','expertcareers-sidebar-300x250','https://placehold.co/300x250/png?text=Demo+Ad','https://example.com/','Demo advertisement',1);
