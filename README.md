@@ -43,3 +43,9 @@ The proposed first publisher is **expertcareers.net**, a website property with a
 
 - [Cloudflare ad server design, onboarding, schema, APIs and security requirements](docs/adserver-setup.md)
 - Future phase: native sponsored-job cards and AdCP seller-agent integration.
+
+## Next design phase — AdCP seller agent
+
+- [AdCP seller-agent architecture, inventory catalog, media-buy workflow and registration checklist](docs/adcp-seller-agent-design.md)
+
+This is documentation only; no seller endpoint or registration has been deployed.
