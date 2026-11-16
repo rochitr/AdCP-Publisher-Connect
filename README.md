@@ -36,3 +36,10 @@ First prove website verification, one display placement, approved media buy, tes
 
 - [AdCP inventory types](docs/adcp-inventory-types.md) (pending review in separate PR)
 - [AdCP property types](docs/adcp-property-types.md) (pending review in separate PR)
+
+## Cloudflare ad server design (documentation only)
+
+The proposed first publisher is **expertcareers.net**, a website property with a 300×250 display placement. The preferred reference infrastructure is Cloudflare Workers + D1 while retaining GoDaddy website hosting. No application has been built or deployed.
+
+- [Cloudflare ad server design, onboarding, schema, APIs and security requirements](docs/adserver-setup.md)
+- Future phase: native sponsored-job cards and AdCP seller-agent integration.
