@@ -79,3 +79,7 @@ This is documentation only; no seller endpoint or registration has been deployed
 - [02 — Consolidated deployment guide](docs/02-deployment-guide.md): future onboarding, infrastructure, ad serving, AdCP integration, discovery and go-live gates in one document.
 
 Existing detailed research and design documents remain as supporting references. No implementation is authorized by these guides.
+
+## Local interactive Command Center
+
+Run `npm install`, `npm run check`, `npm test`, then `npm run dev`. See [local sandbox guide](docs/local-command-center.md). Browser drafts and sample approvals are not live operations.

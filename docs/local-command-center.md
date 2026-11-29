@@ -1,0 +1,2 @@
+# Local command center
+Run npm install, npm run check, npm test, npm run dev. The React UI stores draft configuration in browser localStorage. It has no backend, authentication, live ad serving or official AdCP connection. Sample approval never activates a campaign. Do not expose this sandbox as a production admin interface. The next milestone requires authenticated persistence and protocol validation.
