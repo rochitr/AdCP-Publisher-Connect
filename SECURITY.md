@@ -1,0 +1,3 @@
+# Security policy
+
+This project is an early-stage prototype, not production-ready. Report vulnerabilities privately using GitHub private vulnerability reporting if enabled, or contact the maintainer privately via their GitHub profile. Do not publish secrets or exploit details in public issues. Include affected version, impact and safe reproduction. Do not test third-party properties without authorization. Rotate exposed credentials immediately; deleting a file does not remove history. Production use requires authentication, tenant isolation, budget enforcement, privacy review and protocol conformance.
