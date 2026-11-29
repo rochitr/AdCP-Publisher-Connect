@@ -1,0 +1,15 @@
+{
+  "domain": "publisher.example",
+  "propertyType": "website",
+  "inventory": [
+    {
+      "id": "sidebar",
+      "width": 300,
+      "height": 250,
+      "pricingModel": "CPM"
+    }
+  ],
+  "adServer": "built-in",
+  "deployment": "cloudflare",
+  "campaignApproval": "manual"
+}
