@@ -49,3 +49,12 @@ The proposed first publisher is **expertcareers.net**, a website property with a
 - [AdCP seller-agent architecture, inventory catalog, media-buy workflow and registration checklist](docs/adcp-seller-agent-design.md)
 
 This is documentation only; no seller endpoint or registration has been deployed.
+
+## Primary project guides
+
+**Current focus: Phase 1 design and review; no implementation or deployment.**
+
+- [01 — Design specification](docs/01-design-specification.md): decisions, scope, architecture, data model, acceptance criteria and open questions.
+- [02 — Consolidated deployment guide](docs/02-deployment-guide.md): future onboarding, infrastructure, ad serving, AdCP integration, discovery and go-live gates in one document.
+
+Existing detailed research and design documents remain as supporting references. No implementation is authorized by these guides.
