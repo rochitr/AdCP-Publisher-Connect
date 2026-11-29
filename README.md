@@ -1,5 +1,26 @@
 # AdCP-Publisher-Connect
 
+Publisher Connect is a proposed reusable, publisher-installed AdCP integration toolkit. The initial TypeScript foundation is not yet deployable; no live reference-site deployment is planned.
+
+## Strategy-game Command Center
+
+![Publisher Connect tactical map](assets/command-center.svg)
+
+Static design preview: the eventual UI will use React, TypeScript, Vite and SVG. Readiness must be backed by verified evidence.
+
+## Core skills and starter code
+
+- [Publisher Connect skill](SKILL.md)
+- [Publisher assessment](skills/publisher-assessment/SKILL.md)
+- [Deployment planning](skills/deployment-planning/SKILL.md)
+- [Operations diagnostics](skills/operations-diagnostics/SKILL.md)
+- [Toolkit foundation and limitations](docs/toolkit-foundation.md)
+- [Example configuration](config/publisher.example.json)
+
+Local validation only (Node.js 22): `npm install`, `npm run check`, `npm test`. No cloud deployment commands are included.
+
+## Earlier architecture and design references
+
 Publisher Connect is a proposed hybrid, self-hosted or managed AdCP seller integration for small publishers.
 
 ## Reference publisher
@@ -52,7 +73,7 @@ This is documentation only; no seller endpoint or registration has been deployed
 
 ## Primary project guides
 
-**Current focus: Phase 1 design and review; no implementation or deployment.**
+**Design references: initial starter implementation added; no deployment.**
 
 - [01 — Design specification](docs/01-design-specification.md): decisions, scope, architecture, data model, acceptance criteria and open questions.
 - [02 — Consolidated deployment guide](docs/02-deployment-guide.md): future onboarding, infrastructure, ad serving, AdCP integration, discovery and go-live gates in one document.
